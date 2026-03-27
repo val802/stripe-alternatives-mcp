@@ -1,0 +1,54 @@
+{
+  "name": "stripe-alternatives-mcp",
+  "version": "1.0.0",
+  "description": "Payment processor comparison and risk assessment tools for AI agents. Find the right Stripe alternative for your business based on industry, risk profile, and processing needs. Powered by StripeSwitch.",
+  "keywords": [
+    "mcp",
+    "payment-processor",
+    "stripe",
+    "stripe-alternative",
+    "merchant",
+    "risk-assessment",
+    "fintech",
+    "payments",
+    "high-risk",
+    "mcc-code"
+  ],
+  "author": "StripeSwitch <hello@stripeswitch.com> (https://stripeswitch.com)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "stripe-alternatives-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/val802/stripe-alternatives-mcp"
+  },
+  "homepage": "https://stripeswitch.com",
+  "bugs": {
+    "url": "https://github.com/val802/stripe-alternatives-mcp/issues"
+  }
+}

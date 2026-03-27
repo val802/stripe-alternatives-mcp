@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "frame-payments",
+    "name": "Frame Payments",
+    "website": "https://framepayments.com",
+    "apply_url": "https://app.framepayments.com/register?ref=stripeswitch",
+    "pricing": "Low-risk: 3.5% + $0.39; Mid-risk: 4.0% + $0.39; High-risk: 5.0% + $0.39",
+    "pricing_model": "flat-rate-tiered-by-risk",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "low_risk": "3.5% + $0.39",
+      "mid_risk": "4.0% + $0.39",
+      "high_risk": "5.0% + $0.39",
+      "ach": "0.8% (capped at $5.00)",
+      "instant_payouts": "1.5% (min $0.75)",
+      "3ds": "$0.05 per attempt"
+    },
+    "chargeback_fee": "$15.00 per dispute",
+    "features": [
+      "recurring-billing",
+      "multi-currency",
+      "chargeback-protection",
+      "3d-secure",
+      "ach-processing",
+      "fraud-prevention",
+      "developer-api",
+      "hosted-checkout",
+      "shopify-integration",
+      "instant-payouts",
+      "custom-block-lists",
+      "dedicated-slack-support",
+      "pci-compliance",
+      "digital-wallets",
+      "mobile-payments"
+    ],
+    "categories": [
+      "gaming-dfs",
+      "telehealth",
+      "travel-hospitality",
+      "crypto",
+      "hr-payroll",
+      "ai-platforms",
+      "cbd-hemp",
+      "alcohol-tobacco",
+      "kratom-nicotine",
+      "isv-software-platforms"
+    ],
+    "risk_level": ["low", "medium", "high"],
+    "specialties": "Developer-first API with Stripe-like DX for high-compliance merchants. Specializes in verticals that mainstream processors decline, including gaming, telehealth, crypto, and AI platforms. No contracts or setup fees.",
+    "pros": [
+      "No monthly fees or setup costs — pure pay-as-you-go pricing",
+      "Accepts high-compliance verticals mainstream processors won't touch",
+      "Developer-first API with dedicated Slack support and engineering work sessions"
+    ],
+    "cons": [
+      "Higher rates for high-risk merchants (up to 5.0% + $0.39) compared to low-risk processors",
+      "Newer processor with smaller brand recognition than established players"
+    ],
+    "notes": "Apply URL includes ?ref=stripeswitch affiliate parameter. Transparent tiered pricing by risk level is publicly listed — unusual for high-compliance specialists."
+  },
+  {
+    "id": "durango-merchant-services",
+    "name": "Durango Merchant Services",
+    "website": "https://www.durangomerchantservices.com",
+    "apply_url": "https://www.durangomerchantservices.com/apply",
+    "pricing": "interchange-plus",
+    "pricing_model": "interchange-plus",
+    "monthly_fee": "contact-for-pricing",
+    "setup_fee": null,
+    "transaction_rates": {
+      "note": "Interchange-plus pricing; specific rates require quote. Varies by risk level and industry."
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "high-risk-merchant-accounts",
+      "ach-echeck-processing",
+      "multi-currency",
+      "fraud-protection-gateway",
+      "150-plus-shopping-cart-integrations",
+      "merchant-recovery-services",
+      "in-person-payments",
+      "ecommerce-payments",
+      "recurring-billing",
+      "dedicated-consultant"
+    ],
+    "categories": [
+      "high-compliance-general",
+      "adult-entertainment",
+      "nutraceuticals",
+      "travel-timeshare",
+      "firearms",
+      "credit-repair",
+      "debt-collection",
+      "cannabis-cbd",
+      "online-gaming",
+      "forex-crypto",
+      "pharmaceuticals",
+      "subscription-continuity"
+    ],
+    "risk_level": ["low", "medium", "high"],
+    "specialties": "20+ years specializing in high-compliance and hard-to-place merchants. Offers merchant recovery services for accounts terminated by Stripe, Square, Shopify, or PayPal. Certified payment consultants provide personalized guidance.",
+    "pros": [
+      "20+ years of experience placing high-compliance merchants with acquiring banks",
+      "Merchant recovery services for businesses terminated by mainstream processors",
+      "Works with 150+ shopping cart integrations and major payment gateways"
+    ],
+    "cons": [
+      "Pricing not publicly listed — requires contact for quote",
+      "Some high-risk categories may require higher reserves"
+    ],
+    "notes": "One of the most established high-compliance merchant account providers. Interchange-plus pricing is more transparent than tiered pricing used by many competitors."
+  },
+  {
+    "id": "soar-payments",
+    "name": "Soar Payments",
+    "website": "https://www.soarpay.com",
+    "apply_url": "https://www.soarpay.com/apply/",
+    "pricing": "varies-by-risk",
+    "pricing_model": "tiered-or-interchange-plus",
+    "monthly_fee": "contact-for-pricing",
+    "setup_fee": null,
+    "transaction_rates": {
+      "note": "Pricing not publicly listed; varies by industry and risk level. Contact for quote. Typically tiered pricing for high-risk accounts."
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "high-risk-merchant-accounts",
+      "chargeback-armor",
+      "chargeback-monitoring",
+      "fraud-prevention-filters",
+      "avs-cvv-verification",
+      "nmi-gateway",
+      "authorize-net-gateway",
+      "ach-processing",
+      "recurring-billing",
+      "shopify-integration",
+      "woocommerce-integration",
+      "cash-discount-program",
+      "virtual-terminal",
+      "mobile-pos",
+      "currency-conversion",
+      "invoicing",
+      "payment-links"
+    ],
+    "categories": [
+      "cbd-oil-hemp",
+      "nutraceuticals",
+      "firearms-ammunition",
+      "credit-repair",
+      "debt-collection",
+      "digital-streaming",
+      "fantasy-sports",
+      "subscription-continuity",
+      "travel-timeshare",
+      "vape-ecig",
+      "tobacco-cigars",
+      "telemedicine",
+      "mlm-network-marketing",
+      "precious-metals",
+      "survivalist-tactical",
+      "saas-software",
+      "legal-services",
+      "insurance-warranty",
+      "pawnbrokers",
+      "seminars-coaching"
+    ],
+    "risk_level": ["medium", "high"],
+    "specialties": "12+ years specializing exclusively in high-compliance and regulated industries across 50+ niches. Dallas-based in-house support team. Partners with Chargeback.com for chargeback mitigation via their proprietary 'Chargeback Armor' product.",
+    "pros": [
+      "Broad acceptance across 50+ high-compliance industries with direct acquiring bank relationships",
+      "Chargeback Armor integration provides proactive chargeback monitoring and prevention",
+      "Application typically approved within 48-72 hours for most industries"
+    ],
+    "cons": [
+      "Pricing not disclosed publicly — requires contact for quote",
+      "Does not serve adult entertainment, gambling (full), debt relief, or offshore companies"
+    ],
+    "notes": "Website moved from soarpayments.com (domain for sale) to soarpay.com. The brand name is still 'Soar Payments' but the domain is soarpay.com."
+  },
+  {
+    "id": "paykickstart",
+    "name": "PayKickstart",
+    "website": "https://paykickstart.com",
+    "apply_url": "https://paykickstart.com/register/",
+    "pricing": "2.8% + $0.25 (via Connect); integrates with external gateways",
+    "pricing_model": "platform-fee-plus-gateway",
+    "monthly_fee": "contact-for-pricing",
+    "setup_fee": null,
+    "transaction_rates": {
+      "connect_starter": "2.8% + $0.25",
+      "connect_growth": "2.7% + $0.25",
+      "connect_scale": "2.6% + $0.25",
+      "note": "PayKickstart is NOT a payment processor. It is a subscription billing and affiliate management platform. It integrates with Stripe, Authorize.net, Braintree, Easy Pay Direct, and PayPal as gateways. 'Connect by PayKickstart' is their own payment processing add-on."
+    },
+    "chargeback_fee": "handled-by-underlying-gateway",
+    "features": [
+      "subscription-billing",
+      "affiliate-management",
+      "one-click-upsells",
+      "order-bumps",
+      "hosted-checkout-pages",
+      "iframe-checkout-embeds",
+      "checkout-popups",
+      "payment-links",
+      "coupon-management",
+      "dunning-management",
+      "revenue-analytics",
+      "multi-currency",
+      "tax-profiles",
+      "stripe-integration",
+      "paypal-integration",
+      "authorize-net-integration",
+      "braintree-integration"
+    ],
+    "categories": [
+      "saas-software",
+      "digital-products",
+      "online-courses",
+      "membership-sites",
+      "coaching-consulting",
+      "info-products",
+      "subscription-boxes"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "Subscription billing and affiliate management platform — NOT a payment processor. Best for digital product sellers, course creators, and SaaS businesses needing robust affiliate tracking and subscription management on top of their gateway.",
+    "pros": [
+      "Powerful built-in affiliate management with commission tracking",
+      "Rich subscription billing features: upsells, order bumps, dunning, and checkout customization",
+      "Integrates with multiple gateways (Stripe, Authorize.net, Braintree, PayPal)"
+    ],
+    "cons": [
+      "Not a payment processor — requires a separate payment gateway account",
+      "Primarily suited for digital products and SaaS; less relevant for physical goods merchants"
+    ],
+    "notes": "PayKickstart is a billing/affiliate platform, not a direct payment processor. Physical goods businesses with complex logistics needs may find it limiting. The 'Connect by PayKickstart' option provides processing without a separate gateway but at higher rates."
+  },
+  {
+    "id": "host-merchant-services",
+    "name": "Host Merchant Services",
+    "website": "https://www.hostmerchantservices.com",
+    "apply_url": "https://www.hostmerchantservices.com/get-started/",
+    "pricing": "interchange-plus",
+    "pricing_model": "interchange-plus",
+    "monthly_fee": "contact-for-pricing",
+    "setup_fee": null,
+    "transaction_rates": {
+      "note": "Transparent interchange-plus pricing; specific rates require quote. Advertises 'lowest transaction rates on the market' with lifetime rate lock guarantee."
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "retail-processing",
+      "ecommerce-processing",
+      "mobile-processing",
+      "restaurant-pos",
+      "clover-pos",
+      "swipe-simple",
+      "vital-pos",
+      "emv-chip-terminals",
+      "free-equipment-program",
+      "no-cancellation-fees",
+      "24-7-customer-support",
+      "api-integrations",
+      "lifetime-rate-lock",
+      "business-tools-suite",
+      "customer-analytics",
+      "invoicing"
+    ],
+    "categories": [
+      "retail",
+      "restaurant-food-service",
+      "ecommerce",
+      "mobile-businesses",
+      "medical-healthcare",
+      "construction",
+      "veterinary",
+      "automotive",
+      "fitness-gym",
+      "isv-saas"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "Founded 2010. Known for outstanding customer service (support team 4x larger than sales team, no hold queues). Offers lifetime rate lock — rates won't increase over time. Free equipment program for qualified merchants.",
+    "pros": [
+      "Lifetime rate lock guarantees processing rates won't increase",
+      "24/7/365 support with no hold queues and a team 4x larger than sales",
+      "No cancellation fees and no setup fees"
+    ],
+    "cons": [
+      "Pricing not published online — requires direct quote",
+      "Primarily focused on US domestic merchants; limited high-compliance industry support"
+    ],
+    "notes": "Well-regarded for customer service. Primarily serves low-to-medium risk US merchants. Not a high-compliance specialist."
+  },
+  {
+    "id": "payline-data",
+    "name": "Payline Data",
+    "website": "https://paylinedata.com",
+    "apply_url": "https://paylinedata.com",
+    "pricing": "interchange-plus",
+    "pricing_model": "interchange-plus",
+    "monthly_fee": "contact-for-pricing",
+    "setup_fee": null,
+    "transaction_rates": {
+      "note": "Interchange-plus pricing. Specific markup rates not published publicly; use their payment calculator on paylinedata.com/credit-card-processing-pricing for an estimate. No application fee, no cancellation fee, month-to-month. First month free."
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "in-person-payments",
+      "online-payments",
+      "recurring-billing",
+      "subscription-management",
+      "invoicing",
+      "next-day-deposits",
+      "own-payment-gateway",
+      "developer-api",
+      "no-pci-compliance-fee",
+      "quickbooks-integration",
+      "shopping-cart-integrations",
+      "pos-system-integrations",
+      "virtual-terminal",
+      "mobile-payments"
+    ],
+    "categories": [
+      "retail",
+      "ecommerce",
+      "healthcare-medical",
+      "professional-services",
+      "financial-services",
+      "hospitality",
+      "automotive",
+      "wholesale",
+      "marketing-advertising",
+      "membership-subscription"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "Interchange-plus pricing with no hidden fees. Month-to-month agreements with first month free. Trusted by 24,000+ businesses. Straightforward interchange-plus that saves small businesses an average of 25% vs. bundled-rate processors.",
+    "pros": [
+      "No application, cancellation, or PCI compliance fees",
+      "Month-to-month with first month free — low commitment entry",
+      "Interchange-plus pricing provides maximum transparency and often lower effective rates"
+    ],
+    "cons": [
+      "Specific markup rates not listed publicly — need to use calculator or contact sales",
+      "Primarily serves low-to-medium risk merchants; limited high-compliance support"
+    ],
+    "notes": "Payline Data is a solid interchange-plus processor for mainstream businesses. Their payment calculator on the pricing page helps estimate costs."
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "website": "https://stripe.com",
+    "apply_url": "https://dashboard.stripe.com/register",
+    "pricing": "2.9% + $0.30",
+    "pricing_model": "flat-rate",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "online_domestic": "2.9% + $0.30",
+      "in_person_domestic": "2.7% + $0.05",
+      "international_cards": "+1.5%",
+      "currency_conversion": "+1%",
+      "manually_entered": "+0.5%",
+      "ach_direct_debit": "0.8% (capped at $5.00)",
+      "instant_bank_payments": "2.6% + $0.30",
+      "klarna": "5.99% + $0.30",
+      "stablecoins": "1.5%"
+    },
+    "chargeback_fee": "$15.00 per dispute",
+    "features": [
+      "recurring-billing",
+      "multi-currency",
+      "100-plus-payment-methods",
+      "fraud-prevention-radar",
+      "3d-secure",
+      "ach-processing",
+      "instant-payouts",
+      "developer-api",
+      "hosted-checkout",
+      "payment-links",
+      "invoicing",
+      "connect-platform-marketplace",
+      "billing-subscriptions",
+      "tax-automation",
+      "revenue-recognition",
+      "link-accelerated-checkout",
+      "apple-pay-google-pay",
+      "in-person-terminal",
+      "bank-account-verification",
+      "identity-verification",
+      "klarna-afterpay-bnpl",
+      "sigma-analytics"
+    ],
+    "categories": [
+      "saas-software",
+      "ecommerce",
+      "marketplaces-platforms",
+      "subscription-businesses",
+      "physical-retail",
+      "professional-services",
+      "nonprofits",
+      "startups"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "The developer-standard payments platform. Best-in-class API, 100+ payment methods, global reach in 40+ countries, and a comprehensive suite of financial infrastructure tools. Powers many of the world's largest tech companies.",
+    "pros": [
+      "Best-in-class developer API with extensive documentation, SDKs, and pre-built UI components",
+      "100+ payment methods and multi-currency support in 135+ currencies",
+      "Comprehensive ecosystem: billing, tax, invoicing, fraud, and revenue recognition in one platform"
+    ],
+    "cons": [
+      "Terminates accounts in high-compliance industries without warning; not suitable for regulated verticals",
+      "Flat-rate pricing becomes expensive at high volumes compared to interchange-plus alternatives"
+    ],
+    "notes": "Stripe is explicitly low-to-medium risk only. High-compliance businesses (adult, cannabis, firearms, nutraceuticals, crypto, etc.) are prohibited. Custom pricing available for high-volume merchants."
+  },
+  {
+    "id": "square",
+    "name": "Square",
+    "website": "https://squareup.com",
+    "apply_url": "https://squareup.com/us/en/register",
+    "pricing": "2.6% + $0.15 (in-person); 2.9% + $0.30 (online); 3.5% + $0.15 (keyed)",
+    "pricing_model": "flat-rate",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "in_person_swiped_dipped_tapped": "2.6% + $0.15",
+      "online": "2.9% + $0.30",
+      "manually_keyed": "3.5% + $0.15",
+      "invoices_card": "3.3% + $0.30",
+      "afterpay_bnpl": "6% + $0.30",
+      "note": "Square Plus plan: 2.5% + $0.15 in-person, 2.9% + $0.30 online. Custom pricing available for $250K+/year volume."
+    },
+    "chargeback_fee": "no-fee",
+    "features": [
+      "free-pos-software",
+      "in-person-payments",
+      "online-store",
+      "payment-links",
+      "invoicing",
+      "virtual-terminal",
+      "recurring-payments",
+      "afterpay-bnpl",
+      "apple-pay-google-pay",
+      "offline-payments",
+      "instant-deposits",
+      "square-banking",
+      "square-loans",
+      "inventory-management",
+      "employee-management",
+      "reporting-analytics",
+      "hardware-ecosystem",
+      "api-sdk"
+    ],
+    "categories": [
+      "retail",
+      "restaurant-food-service",
+      "beauty-salon",
+      "fitness-wellness",
+      "professional-services",
+      "home-repair-services",
+      "nonprofits",
+      "mobile-businesses",
+      "ecommerce"
+    ],
+    "risk_level": ["low"],
+    "specialties": "All-in-one POS and payments ecosystem for brick-and-mortar and omnichannel merchants. Free POS software, no monthly fees, instant access to funds via Square Checking, and an extensive hardware lineup.",
+    "pros": [
+      "Free POS software with no monthly fee and no long-term contracts",
+      "Comprehensive hardware ecosystem from card readers to full register setups",
+      "Integrated banking, loans, and payroll reduce the need for separate financial tools"
+    ],
+    "cons": [
+      "Low-risk only — known for abrupt account terminations for borderline or high-compliance businesses",
+      "Flat-rate pricing is not cost-effective for high-volume merchants"
+    ],
+    "notes": "Square is strictly low-risk and consumer-friendly. Best suited for restaurants, retail, and service businesses. Not suitable for high-compliance industries."
+  },
+  {
+    "id": "paypal",
+    "name": "PayPal",
+    "website": "https://www.paypal.com",
+    "apply_url": "https://www.paypal.com/us/webapps/mpp/account-selection",
+    "pricing": "2.99% + $0.49 (standard card); 3.49% + $0.49 (PayPal Checkout)",
+    "pricing_model": "flat-rate",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "standard_card_and_debit": "2.99% + $0.49",
+      "paypal_checkout_guest": "3.49% + $0.49",
+      "qr_code_transactions": "2.29% + $0.09",
+      "send_receive_goods_services": "2.99%",
+      "pay_later": "4.99% + $0.49",
+      "ach_pay_by_bank": "1% (capped at $10.00)",
+      "venmo_business": "3.49% + $0.49",
+      "international_additional": "+1.50%",
+      "note": "Fixed fee for USD is $0.49 per transaction on most commercial transaction types."
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "paypal-button-checkout",
+      "pay-later-bnpl",
+      "venmo-payments",
+      "invoicing",
+      "recurring-billing",
+      "multi-currency-150-plus",
+      "global-reach-200-plus-markets",
+      "buyer-protection",
+      "dispute-resolution",
+      "crypto-buy-sell",
+      "qr-code-payments",
+      "virtual-terminal",
+      "payment-links",
+      "apple-pay-google-pay",
+      "ach-payments",
+      "paypal-here-card-reader"
+    ],
+    "categories": [
+      "ecommerce",
+      "retail",
+      "freelancers",
+      "small-businesses",
+      "nonprofits",
+      "international-sellers",
+      "marketplaces"
+    ],
+    "risk_level": ["low"],
+    "specialties": "The world's most recognizable digital wallet and checkout button. Trusted consumer brand improves checkout conversion. 200+ global markets, 150+ currencies, and Venmo integration for US consumers.",
+    "pros": [
+      "Recognized brand increases consumer trust and checkout conversion rates",
+      "Massive global reach: 200+ markets and 150+ currencies",
+      "No monthly fees and easy setup with no technical integration required"
+    ],
+    "cons": [
+      "Notorious for account holds and freezes with little warning or recourse",
+      "High-compliance businesses are prohibited; aggressively terminates flagged accounts"
+    ],
+    "notes": "PayPal's buyer protection program and fund holds can be problematic for businesses with high dispute rates. Not suitable for high-compliance industries. Braintree (owned by PayPal) is the developer/enterprise version."
+  },
+  {
+    "id": "helcim",
+    "name": "Helcim",
+    "website": "https://www.helcim.com",
+    "apply_url": "https://hub.helcim.com/signup/register/",
+    "pricing": "interchange+ 0.40% + $0.08 (in-person, up to $50K/mo); interchange+ 0.50% + $0.25 (online)",
+    "pricing_model": "interchange-plus",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "in_person_tier1": "interchange+ 0.40% + $0.08 (up to $50K/mo)",
+      "in_person_tier2": "interchange+ 0.35% + $0.07 ($50K-$100K/mo)",
+      "in_person_tier3": "interchange+ 0.25% + $0.07 ($100K-$500K/mo)",
+      "in_person_tier4": "interchange+ 0.20% + $0.06 ($500K-$1M/mo)",
+      "in_person_tier5": "interchange+ 0.15% + $0.06 ($1M+/mo)",
+      "online_keyed_tier1": "interchange+ 0.50% + $0.25 (up to $50K/mo)",
+      "online_keyed_tier2": "interchange+ 0.45% + $0.20 ($50K-$100K/mo)",
+      "online_keyed_tier3": "interchange+ 0.35% + $0.20 ($100K-$500K/mo)",
+      "online_keyed_tier4": "interchange+ 0.25% + $0.15 ($500K-$1M/mo)",
+      "online_keyed_tier5": "interchange+ 0.15% + $0.15 ($1M+/mo)",
+      "ach": "0.5% + $0.25 (capped at $6 for transactions under $25K)",
+      "recurring_billing_addon": "+0.4% per transaction"
+    },
+    "chargeback_fee": "$15.00 per occurrence (free if you win)",
+    "features": [
+      "interchange-plus-pricing",
+      "volume-discounts",
+      "virtual-terminal",
+      "invoicing",
+      "hosted-payment-pages",
+      "payment-links",
+      "online-checkout",
+      "credit-card-vault",
+      "recurring-payments",
+      "developer-api",
+      "ach-processing",
+      "in-person-smart-terminal",
+      "tap-to-pay-iphone",
+      "no-monthly-fees",
+      "no-contracts",
+      "next-day-deposits",
+      "surcharging",
+      "level-2-3-interchange-optimization"
+    ],
+    "categories": [
+      "retail",
+      "ecommerce",
+      "professional-services",
+      "healthcare-medical",
+      "restaurants",
+      "nonprofits",
+      "b2b-businesses",
+      "small-to-medium-businesses"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "Fully transparent interchange-plus pricing with no monthly fees, no contracts, and automatic volume discounts. Known as the most cost-transparent option for small and medium businesses. All tools included at no extra cost.",
+    "pros": [
+      "Transparent interchange-plus pricing with automatic volume discounts — no negotiation required",
+      "No monthly fees, no setup fees, no contracts — all tools included free",
+      "Chargeback fee is waived if you win the dispute"
+    ],
+    "cons": [
+      "Not available for high-compliance or high-risk industries",
+      "Primarily serves US and Canadian merchants; limited global reach"
+    ],
+    "notes": "Helcim is frequently cited as the best value for small businesses processing under $500K/year. All-inclusive pricing with no hidden fees makes it very predictable."
+  },
+  {
+    "id": "stax",
+    "name": "Stax",
+    "website": "https://staxpayments.com",
+    "apply_url": "https://staxpayments.com/get-started",
+    "pricing": "$99/month + $0.08/transaction (in-person) + interchange; 0% markup on interchange",
+    "pricing_model": "subscription-plus-flat-fee",
+    "monthly_fee": "$99+/month",
+    "setup_fee": null,
+    "transaction_rates": {
+      "in_person_above_interchange": "$0.08 per transaction",
+      "online_keyed_above_interchange": "$0.15 per transaction",
+      "ach": "$0.60 per transaction",
+      "merchant_debit_surcharge": "1.25% + $0.25",
+      "credit_surcharging_to_merchant": "0%",
+      "note": "0% markup on interchange. Monthly subscription replaces percentage markup. Plans start at $99/mo for up to $150K/year, $139/mo up to $250K/year, $199+/mo for $250K+/year."
+    },
+    "chargeback_fee": "$25 per chargeback",
+    "features": [
+      "zero-percent-interchange-markup",
+      "subscription-billing",
+      "invoicing",
+      "recurring-payments",
+      "text-to-pay",
+      "payment-links",
+      "payment-buttons-qr-codes",
+      "virtual-terminal",
+      "api-integration",
+      "dashboards-analytics",
+      "accounting-reconciliation",
+      "ach-processing",
+      "surcharging-program",
+      "stored-card-updates"
+    ],
+    "categories": [
+      "saas-software",
+      "professional-services",
+      "healthcare-medical",
+      "retail",
+      "ecommerce",
+      "legal-services",
+      "accounting-finance",
+      "home-services"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "Subscription-based model with 0% markup on interchange — ideal for businesses processing $150K+/year where the flat monthly fee is more economical than percentage-based pricing. Formerly known as Fattmerchant.",
+    "pros": [
+      "0% markup on interchange is uniquely cost-effective for high-volume merchants ($150K+/year)",
+      "All features included in subscription — no à la carte pricing",
+      "Transparent pricing with no hidden percentages on top of interchange"
+    ],
+    "cons": [
+      "$99+/month subscription fee makes it expensive for low-volume merchants",
+      "Not suitable for high-compliance industries"
+    ],
+    "notes": "Stax (formerly Fattmerchant) is based in Orlando, FL. The correct website is staxpayments.com — stax.com is an unrelated consulting firm (Grant Thornton Stax)."
+  },
+  {
+    "id": "paddle",
+    "name": "Paddle",
+    "website": "https://www.paddle.com",
+    "apply_url": "https://www.paddle.com/get-started",
+    "pricing": "5% + $0.50 (standard); custom for enterprise",
+    "pricing_model": "merchant-of-record-flat-rate",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "standard": "5% + $0.50 per transaction",
+      "custom_enterprise": "contact-for-pricing",
+      "note": "Paddle acts as Merchant of Record (MoR), handling all tax collection, compliance, and global payments within one fee. Specific rates confirmed by third-party sources as approximately 5% + $0.50 for standard plan. Products under $10 require custom pricing."
+    },
+    "chargeback_fee": "included-in-platform-fee",
+    "features": [
+      "merchant-of-record",
+      "global-tax-compliance-vat-gst",
+      "tax-registration-filing-remittance",
+      "subscription-billing",
+      "dunning-churn-recovery",
+      "multi-currency-checkout",
+      "localized-payment-methods",
+      "fraud-chargeback-protection",
+      "invoicing-b2b",
+      "revenue-reporting",
+      "subscription-analytics",
+      "customer-self-service-portal",
+      "billing-support-included",
+      "no-lock-in",
+      "24-7-support"
+    ],
+    "categories": [
+      "saas-software",
+      "digital-products",
+      "mobile-apps",
+      "b2b-software",
+      "online-subscriptions",
+      "software-companies"
+    ],
+    "risk_level": ["low"],
+    "specialties": "Merchant of Record platform for SaaS and digital product companies. Paddle handles all global tax obligations (VAT, GST, sales tax) automatically, eliminating the need for businesses to register for taxes in each country.",
+    "pros": [
+      "Full Merchant of Record — Paddle owns tax liability in every country, eliminating compliance burden",
+      "All-inclusive: subscriptions, tax, compliance, churn recovery, and support in one fee",
+      "Ideal for SaaS businesses selling internationally without needing a global entity"
+    ],
+    "cons": [
+      "Higher effective rate (~5% + $0.50) than direct payment processors",
+      "Designed exclusively for software/digital products — not suitable for physical goods"
+    ],
+    "notes": "Paddle competes with Lemon Squeezy and similar MoR platforms. Best for SaaS companies that want to sell globally without managing tax compliance in each jurisdiction."
+  },
+  {
+    "id": "chargebee",
+    "name": "Chargebee",
+    "website": "https://www.chargebee.com",
+    "apply_url": "https://www.chargebee.com/signup/",
+    "pricing": "Free up to $250K cumulative billing; then 0.75% on billing",
+    "pricing_model": "platform-fee-not-payment-processor",
+    "monthly_fee": "Free (Starter); $599/month (Performance plan at $100K/mo billing)",
+    "setup_fee": null,
+    "transaction_rates": {
+      "starter_overage": "0.75% on billing after first $250K cumulative",
+      "performance": "$7,188/year (billed monthly) for up to $100K/month billing",
+      "enterprise": "contact-for-pricing",
+      "note": "Chargebee is NOT a payment processor. It is a subscription management and revenue operations platform. Payment processing is handled by integrated gateways (Stripe, Braintree, Authorize.net, PayPal, Adyen, and 35+ others). The 0.75% is a platform fee on billing volume, not a processing fee."
+    },
+    "chargeback_fee": "handled-by-underlying-gateway",
+    "features": [
+      "subscription-management",
+      "usage-based-billing",
+      "hybrid-billing",
+      "dunning-smart-retry",
+      "revenue-recognition-gaap",
+      "cpq-configure-price-quote",
+      "multi-entity-support",
+      "35-plus-gateway-integrations",
+      "hosted-checkout",
+      "self-serve-customer-portal",
+      "multi-currency",
+      "global-tax-support",
+      "revenue-analytics",
+      "cohort-reporting",
+      "salesforce-hubspot-integration",
+      "netsuite-xero-quickbooks-integration",
+      "churn-prevention"
+    ],
+    "categories": [
+      "saas-software",
+      "subscription-businesses",
+      "b2b-enterprise-software",
+      "media-publishing",
+      "membership-sites",
+      "usage-based-businesses"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "Enterprise subscription management and revenue operations platform. Best for complex SaaS billing: usage-based, hybrid models, multi-entity, and CPQ. Integrates with 35+ payment gateways and major CRM/ERP systems.",
+    "pros": [
+      "Free Starter plan up to $250K cumulative billing with no upfront commitment",
+      "Handles complex billing models: usage-based, hybrid, metered, and contract-based",
+      "Integrates with 35+ payment gateways and major business systems (Salesforce, NetSuite, QuickBooks)"
+    ],
+    "cons": [
+      "Not a payment processor — requires separate gateway account",
+      "Performance plan costs scale quickly and may be expensive for mid-size businesses"
+    ],
+    "notes": "Chargebee is a subscription billing platform, not a payment processor. It works on top of a gateway like Stripe or Braintree. Best for SaaS companies with complex billing requirements."
+  },
+  {
+    "id": "adyen",
+    "name": "Adyen",
+    "website": "https://www.adyen.com",
+    "apply_url": "https://www.adyen.com/contact/sales",
+    "pricing": "interchange++ pricing; processing fee + payment method fee per transaction",
+    "pricing_model": "interchange-plus-plus",
+    "monthly_fee": "contact-for-pricing",
+    "setup_fee": null,
+    "transaction_rates": {
+      "model": "Interchange++ (interchange + scheme fees + Adyen processing fee)",
+      "processing_fee_note": "Fixed processing fee per transaction plus interchange and scheme fees passed through at cost",
+      "physical_goods_travel": "1% (min EUR 0.12) for Adyen's markup on top of interchange",
+      "digital_goods": "2% (min EUR 0.12) for Adyen's markup",
+      "gambling": "1.5% (min EUR 0.95)",
+      "gaming_gambling_travel_finserv_additional": "Up to 3% additional",
+      "note": "No setup fees, no monthly fees. Enterprise-focused. Minimum invoice thresholds apply. Contact sales for full pricing."
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "unified-commerce-single-integration",
+      "global-acquiring-direct",
+      "150-plus-payment-methods",
+      "multi-currency-flexible-payouts",
+      "advanced-risk-management",
+      "network-tokenization",
+      "revenue-optimization",
+      "acquiring-processing-issuing",
+      "in-person-terminals",
+      "embedded-finance",
+      "platform-payments-marketplaces",
+      "data-analytics",
+      "3d-secure-2",
+      "dynamic-currency-conversion",
+      "local-payment-methods"
+    ],
+    "categories": [
+      "enterprise-ecommerce",
+      "global-retail",
+      "travel-hospitality",
+      "gaming-gambling",
+      "financial-services",
+      "marketplaces-platforms",
+      "digital-goods",
+      "airlines",
+      "large-scale-businesses"
+    ],
+    "risk_level": ["low", "medium", "high"],
+    "specialties": "Global enterprise payments platform used by major brands (Spotify, Uber, eBay, McDonald's). Direct acquiring relationships in major markets eliminate middlemen. Unified single integration covers all channels, payment methods, and countries.",
+    "pros": [
+      "Direct acquiring in major markets provides higher authorization rates and lower costs",
+      "Single unified integration covers online, in-person, and embedded payments globally",
+      "Interchange++ pricing is the most transparent model — full cost visibility at the transaction level"
+    ],
+    "cons": [
+      "Requires enterprise-level processing volume — not practical for small businesses",
+      "Onboarding is sales-process driven and can take weeks; no self-serve option"
+    ],
+    "notes": "Adyen is ideal for large enterprises and platforms. Developer test accounts available at adyen.com/signup, but becoming a live customer requires a sales conversation. Not self-serve."
+  },
+  {
+    "id": "braintree",
+    "name": "Braintree",
+    "website": "https://www.braintreepayments.com",
+    "apply_url": "https://www.paypal.com/us/braintree",
+    "pricing": "2.89% + $0.29 (standard cards and digital wallets)",
+    "pricing_model": "flat-rate",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "standard_cards_digital_wallets": "2.89% + $0.29",
+      "amex_passthrough": "$0.15 per transaction (for merchants with own AMEX agreement)",
+      "non_usd_currency": "+1%",
+      "international_card": "+1%",
+      "chargeback": "$15.00",
+      "venmo_us_only": "3.49% + $0.49",
+      "ach_direct_debit": "0.75% (capped at $5.00)",
+      "ach_returned": "$5.00",
+      "note": "Custom flat rates, interchange-plus, and volume discounts available for established businesses. Owned by PayPal."
+    },
+    "chargeback_fee": "$15.00 per dispute",
+    "features": [
+      "global-payment-methods",
+      "paypal-venmo-integration",
+      "apple-pay-google-pay",
+      "3d-secure",
+      "fraud-prevention-kount",
+      "ach-direct-debit",
+      "recurring-billing",
+      "multi-currency",
+      "mobile-sdks-ios-android",
+      "sandbox-testing-environment",
+      "hosted-payment-fields",
+      "payment-orchestration",
+      "network-tokenization",
+      "200-plus-market-payouts",
+      "pci-dss-compliance"
+    ],
+    "categories": [
+      "enterprise-ecommerce",
+      "saas-software",
+      "marketplaces-platforms",
+      "subscription-businesses",
+      "mobile-apps",
+      "global-businesses"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "PayPal's enterprise developer payment platform. Enables PayPal, Venmo, and 200+ global payment methods via a single integration. Strong mobile SDKs and payment orchestration for large-scale platforms.",
+    "pros": [
+      "Built-in PayPal and Venmo acceptance increases checkout conversion",
+      "No monthly fees with competitive flat rates and no fees for PayPal/Venmo acceptance",
+      "Strong mobile SDKs and sandbox environment for developer testing"
+    ],
+    "cons": [
+      "Owned by PayPal — shares PayPal's risk aversion toward high-compliance industries",
+      "Customer support is often cited as slow or difficult to reach for smaller merchants"
+    ],
+    "notes": "Braintree is PayPal's developer/enterprise gateway. The main apply/info page is at paypal.com/us/braintree. The braintreepayments.com domain redirects there."
+  },
+  {
+    "id": "worldpay",
+    "name": "Worldpay",
+    "website": "https://www.worldpay.com",
+    "apply_url": "https://www.worldpay.com/en/contact-us",
+    "pricing": "contact-for-pricing",
+    "pricing_model": "custom-quote-based",
+    "monthly_fee": "contact-for-pricing",
+    "setup_fee": null,
+    "transaction_rates": {
+      "note": "Pricing not publicly listed; quote-based depending on industry, volume, card mix, and risk profile. Indicative UK rates for retail: 0.60%-1.50% in-person, 1.00%-1.90% online (varies by card type and volume). US rates are similarly tiered. Three-year contracts standard for enterprise.",
+      "us_small_business": "Interchange-plus pricing available; contact for rates",
+      "enterprise": "Custom negotiated rates"
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "global-acquiring",
+      "300-plus-payment-methods",
+      "126-currencies",
+      "in-person-terminals",
+      "online-payments-gateway",
+      "advanced-fraud-screening",
+      "3d-secure-authentication",
+      "smart-routing",
+      "intelligent-retries",
+      "embedded-finance",
+      "real-time-payments",
+      "automated-settlements",
+      "omnichannel-payments",
+      "software-platform-embedded-payments",
+      "24-7-phone-support"
+    ],
+    "categories": [
+      "enterprise-retail",
+      "ecommerce",
+      "restaurants-hospitality",
+      "healthcare",
+      "utilities",
+      "government",
+      "software-platforms",
+      "global-enterprise",
+      "financial-services"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "One of the world's largest payment processors, processing $2.3+ trillion annually. Strong enterprise and large SMB focus. Undergoing merger with Global Payments. 300+ payment methods, 126 currencies, and direct acquiring relationships globally.",
+    "pros": [
+      "Massive global reach with direct acquiring in major markets worldwide",
+      "300+ payment methods and 126 currencies for global commerce",
+      "Enterprise-grade fraud screening and payment optimization tools"
+    ],
+    "cons": [
+      "Pricing is quote-based and not transparent; requires sales engagement",
+      "Typically requires long-term contracts (3 years) with early termination fees"
+    ],
+    "notes": "Worldpay is undergoing a merger with Global Payments (2025-2026). Primarily enterprise-focused; small businesses may find better value with simpler alternatives. Not suitable for high-compliance industries."
+  },
+  {
+    "id": "checkout-com",
+    "name": "Checkout.com",
+    "website": "https://www.checkout.com",
+    "apply_url": "https://www.checkout.com/contact-sales",
+    "pricing": "contact-for-pricing",
+    "pricing_model": "custom-interchange-plus-plus",
+    "monthly_fee": null,
+    "setup_fee": null,
+    "transaction_rates": {
+      "model": "Flat-rate or interchange++ depending on business profile and risk",
+      "note": "No publicly listed rates. Pricing is custom and based on business profile, volume, and risk category. No setup fees, no account maintenance fees, no surprise fees. Free for registered charities. Contact sales for pricing."
+    },
+    "chargeback_fee": "contact-for-pricing",
+    "features": [
+      "unified-payments-api",
+      "150-plus-currencies",
+      "45-plus-countries-domestic",
+      "advanced-fraud-ml",
+      "chargeback-management",
+      "transaction-level-analytics",
+      "data-reporting",
+      "local-payment-methods",
+      "3d-secure",
+      "network-tokenization",
+      "recurring-billing",
+      "mobile-payments",
+      "in-person-payments",
+      "dedicated-account-management",
+      "data-migration-support",
+      "99-99-percent-uptime"
+    ],
+    "categories": [
+      "enterprise-ecommerce",
+      "fintech",
+      "digital-goods",
+      "global-platforms",
+      "travel",
+      "retail",
+      "marketplaces",
+      "financial-services"
+    ],
+    "risk_level": ["low", "medium"],
+    "specialties": "Enterprise and high-growth payments infrastructure used by Wise, Spotify, Pizza Hut, and others. Single unified API, 150+ currencies, and ML-powered fraud tools. Known for high acceptance rates and granular transaction data.",
+    "pros": [
+      "Unified API with global reach: 150+ currencies and 45+ domestic markets",
+      "No setup, maintenance, or hidden fees — transparent pricing model",
+      "Advanced ML fraud detection and granular transaction-level analytics"
+    ],
+    "cons": [
+      "Not self-serve — requires sales engagement for pricing and onboarding",
+      "Primarily suited for enterprise and high-growth companies; not for small businesses"
+    ],
+    "notes": "Checkout.com competes directly with Adyen in the enterprise space. 99.99% uptime SLA. Charges no fees for registered charities. Custom pricing for all merchants."
+  }
+]
